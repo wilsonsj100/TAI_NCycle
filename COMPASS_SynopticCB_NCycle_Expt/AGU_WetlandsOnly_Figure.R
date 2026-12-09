@@ -1,3 +1,11 @@
+#packages
+library(ggplot2)
+library(data.table)
+library(tidyr)
+library(dplyr)
+library(ggpubr)
+library(car)
+library(here)
 
 
 #read in the data 
@@ -29,7 +37,7 @@ RatesAvg <- RatesAvg %>%
 
 
 #set colors
-compass_coolors2 <- c( "darkseagreen4", "aquamarine4", "darkslategray" )
+compass_coolors2 <- c("deeppink4", "#8B004F", "#5C0035")
 
 
 Allavg <- ggplot(data=RatesAvg, aes(x=Site, y=mean, fill=Site)) +
